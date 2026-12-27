@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Trails after dusk</title>
-<meta name="claude:search" content="A one-page personal website about hiking and travel. It shows trails walked, a day-by-day look at one longer trek with its height profile, a packing list and a wishlist of future trips. Dark, moody look with an illustrated mountain valley at dusk and a lit tent. Also a hiking journal, travel blog or hobby page.">
+<meta name="claude:search" content="A one-page personal website about hiking and travel. It opens with an illustrated valley, then a photo and short introduction, trails walked, a day-by-day look at one longer trek with its height profile, a packing list and a wishlist of future trips. Dark, moody look with an illustrated mountain valley at dusk and a lit tent. Also a hiking journal, travel blog or hobby page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Alegreya:wght@600&display=swap">
 <style>
@@ -32,6 +32,11 @@ nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:non
 nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .intro{display:grid;gap:14px;max-width:530px;padding-top:clamp(20px,5vh,56px)}
 .intro p{font-size:19px;line-height:1.45}
+
+#about{background:var(--plum);display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:center}
+#about img{display:block;width:100%;height:auto;border-radius:6px}
+#about div{display:grid;gap:16px}
+#about p{font-size:19px;color:#e3ccd0}
 
 .trail{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:10px 48px;padding:26px 0;border-top:1px solid #57354e}
 .trail p{color:var(--soft)}
@@ -63,7 +68,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
 footer a:focus-visible{outline-color:#2a0f16}
 
 @media(max-width:760px){
- .trail,.kit,.next{grid-template-columns:minmax(0,1fr)}
+ #about,.trail,.kit,.next{grid-template-columns:minmax(0,1fr)}
  .days{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 0}
  header{min-height:740px}
 }
@@ -116,7 +121,7 @@ footer a:focus-visible{outline-color:#2a0f16}
 <g id="near" fill="#190f18"></g>
 </svg>
 <div class="top">
-<nav aria-label="Sections"><a href="#trails">Trails</a><a href="#trek">A longer walk</a><a href="#pack">Packing</a><a href="#next">Next trips</a></nav>
+<nav aria-label="Sections"><a href="#about">About</a><a href="#trails">Trails</a><a href="#trek">Long walk</a><a href="#pack">Packing</a><a href="#next">Next</a></nav>
 <div class="intro">
 <h1>Trails after dusk</h1>
 <p>I travel to walk. This is where I keep the routes I loved, what I carried and where I want to go next.</p>
@@ -125,6 +130,13 @@ footer a:focus-visible{outline-color:#2a0f16}
 </header>
 
 <main>
+<section class="band" id="about">
+<img src="images/me.jpg" width="512" height="640" alt="Selfie on a sandy beach in mirrored sunglasses and a blue T-shirt, with swimmers in the bay and a wooded headland behind">
+<div><h2>Hello, I’m the one doing the walking</h2>
+<p>Mountains get most of the space on this page, but I’m just as happy where the path runs out and the sand begins.</p>
+<p>Have a look around: the trails come first, then what I pack and where I’m hoping to go.</p></div>
+</section>
+
 <section class="band" id="trails">
 <div class="head"><h2>Trails worth the sore legs</h2><p>Distances are approximate. These trips are samples, ready to swap for your own.</p></div>
 <ol id="list"></ol>
